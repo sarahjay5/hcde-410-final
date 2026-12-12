@@ -1,0 +1,12 @@
+
+.ipynb_checkpoints/
+*.csv
+# Downloaded city data (details in README for where to get it)
+data/*.csv
+data/*.zip
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
